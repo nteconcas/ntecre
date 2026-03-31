@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contatos Internos | CRE Concórdia</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Header (mesmo do index) -->
+  <header class="header">
+    <div class="logo">
+      <i class="fas fa-graduation-cap"></i>
+      <span>CRE Concórdia</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Início</a>
+      <a href="contatos-internos.html" class="nav-link active">Contatos Internos</a>
+      <a href="gestores-escolas.html" class="nav-link">Gestores Escolares</a>
+      <a href="aplicativos.html" class="nav-link">Aplicativos</a>
+    </nav>
+    <button class="btn-exit" id="btnExit">
+      <i class="fas fa-sign-out-alt"></i> Sair
+    </button>
+    <button class="mobile-toggle" id="mobileToggle">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+  <main class="page-container">
+    <div class="page-header fade-in">
+      <h1><i class="fas fa-address-book"></i> Contatos Internos</h1>
+      <p>Equipe da Coordenadoria Regional de Educação de Concórdia</p>
+      
+      <!-- Barra de Busca -->
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="Buscar por nome, setor ou ramal...">
+      </div>
+    </div>
+
+    <!-- Filtros por Setor -->
+    <div class="filters fade-in-up">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="Administrativo">Administrativo</button>
+      <button class="filter-btn" data-filter="Ensino">Ensino</button>
+      <button class="filter-btn" data-filter="NTE">NTE</button>
+      <button class="filter-btn" data-filter="Recursos Humanos">RH</button>
+      <button class="filter-btn" data-filter="Equipe Multiprofissional">Multiprofissional</button>
+    </div>
+
+    <!-- Lista de Contatos -->
+    <div class="contacts-grid" id="contactsGrid">
+      <!-- Administrativo -->
+      <div class="contact-card" data-sector="Administrativo" data-name="jadimar frigeri">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Jadimar Frigeri</h4>
+          <span class="sector-tag">Administrativo</span>
+          <div class="phones">
+            <a href="tel:34826009"><i class="fas fa-phone"></i> 3482-6009</a>
+            <a href="tel:26009"><i class="fas fa-phone-volume"></i> Ramal: 26009</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826009"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Administrativo" data-name="jane miozzo">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Jane Miozzo</h4>
+          <span class="sector-tag">Administrativo</span>
+          <div class="phones">
+            <a href="tel:34826035"><i class="fas fa-phone"></i> 3482-6035</a>
+            <a href="tel:26035"><i class="fas fa-phone-volume"></i> Ramal: 26035</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826035"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <!-- Adicione todos os contatos da lista aqui... -->
+      <!-- Exemplo: NTE -->
+      <div class="contact-card highlight-card" data-sector="NTE" data-name="cleuder streit">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Cleuder Streit</h4>
+          <span class="sector-tag">NTE</span>
+          <div class="phones">
+            <a href="tel:34826030"><i class="fas fa-phone"></i> 3482-6030</a>
+            <a href="tel:26030"><i class="fas fa-phone-volume"></i> Ramal: 26030</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826030"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="NTE" data-name="leonardo gosenheimer">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Leonardo Gosenheimer</h4>
+          <span class="sector-tag">NTE</span>
+          <div class="phones">
+            <a href="tel:34826014"><i class="fas fa-phone"></i> 3482-6014</a>
+            <a href="tel:26014"><i class="fas fa-phone-volume"></i> Ramal: 26014</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826014"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <!-- Ensino -->
+      <div class="contact-card" data-sector="Ensino" data-name="gery ricci">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Gery Ricci</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826023"><i class="fas fa-phone"></i> 3482-6023</a>
+            <a href="tel:26023"><i class="fas fa-phone-volume"></i> Ramal: 26023</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826023"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <!-- ... e assim por diante para todos os contatos da lista -->
+
+    </div>
+
+    <!-- Toast de Confirmação -->
+    <div class="toast" id="toast">
+      <i class="fas fa-check-circle"></i> Número copiado!
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 CRE Concórdia - SED/SC</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
