@@ -39,18 +39,6 @@ if (mobileToggle && nav) {
   });
 }
 
-// ===== BOTÃO SAIR =====
-const btnExit = document.getElementById('btnExit');
-if (btnExit) {
-  btnExit.addEventListener('click', () => {
-    if (confirm('Deseja realmente sair do sistema?')) {
-      // Aqui você pode redirecionar para login ou limpar sessão
-      window.location.href = 'index.html';
-      // Ou: sessionStorage.clear(); window.location.reload();
-    }
-  });
-}
-
 // ===== BUSCA DE CONTATOS =====
 const searchInput = document.getElementById('searchInput');
 const contactsGrid = document.getElementById('contactsGrid');

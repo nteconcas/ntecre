@@ -18,11 +18,7 @@
       <a href="index.html" class="nav-link">Início</a>
       <a href="contatos-internos.html" class="nav-link active">Contatos Internos</a>
       <a href="gestores-escolas.html" class="nav-link">Gestores Escolares</a>
-      <a href="aplicativos.html" class="nav-link">Aplicativos</a>
     </nav>
-    <button class="btn-exit" id="btnExit">
-      <i class="fas fa-sign-out-alt"></i> Sair
-    </button>
     <button class="mobile-toggle" id="mobileToggle">
       <i class="fas fa-bars"></i>
     </button>
@@ -44,15 +40,18 @@
     <div class="filters fade-in-up">
       <button class="filter-btn active" data-filter="all">Todos</button>
       <button class="filter-btn" data-filter="Administrativo">Administrativo</button>
+      <button class="filter-btn" data-filter="Supervisora">Supervisora</button>
       <button class="filter-btn" data-filter="Ensino">Ensino</button>
       <button class="filter-btn" data-filter="NTE">NTE</button>
-      <button class="filter-btn" data-filter="Recursos Humanos">RH</button>
+      <button class="filter-btn" data-filter="Recursos Humanos">Recursos Humanos</button>
+      <button class="filter-btn" data-filter="Núcleo de Convênios">Núcleo de Convênios</button>
+      <button class="filter-btn" data-filter="Infraestrutura">Infraestrutura</button>
+      <button class="filter-btn" data-filter="Núcleo de Formação">Núcleo de Formação</button>
       <button class="filter-btn" data-filter="Equipe Multiprofissional">Multiprofissional</button>
     </div>
 
     <!-- Lista de Contatos -->
     <div class="contacts-grid" id="contactsGrid">
-      <!-- Administrativo -->
       <div class="contact-card" data-sector="Administrativo" data-name="jadimar frigeri">
         <div class="contact-avatar"><i class="fas fa-user"></i></div>
         <div class="contact-info">
@@ -85,20 +84,226 @@
         </div>
       </div>
 
-      <!-- Adicione todos os contatos da lista aqui... -->
-      <!-- Exemplo: NTE -->
-      <div class="contact-card highlight-card" data-sector="NTE" data-name="cleuder streit">
+      <div class="contact-card" data-sector="Administrativo" data-name="nilva rebelatto">
         <div class="contact-avatar"><i class="fas fa-user"></i></div>
         <div class="contact-info">
-          <h4>Cleuder Streit</h4>
-          <span class="sector-tag">NTE</span>
+          <h4>Nilva Rebelatto</h4>
+          <span class="sector-tag">Administrativo</span>
           <div class="phones">
-            <a href="tel:34826030"><i class="fas fa-phone"></i> 3482-6030</a>
-            <a href="tel:26030"><i class="fas fa-phone-volume"></i> Ramal: 26030</a>
+            <a href="tel:34826008"><i class="fas fa-phone"></i> 3482-6008</a>
+            <a href="tel:26008"><i class="fas fa-phone-volume"></i> Ramal: 26008</a>
           </div>
         </div>
         <div class="contact-actions">
-          <button class="btn-copy" data-clipboard="34826030"><i class="fas fa-copy"></i></button>
+          <button class="btn-copy" data-clipboard="34826008"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Administrativo" data-name="noeli burile">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Noeli Burile</h4>
+          <span class="sector-tag">Administrativo</span>
+          <div class="phones">
+            <a href="tel:328"><i class="fas fa-phone"></i> 328</a>
+            <a href="tel:26003"><i class="fas fa-phone-volume"></i> Ramal: 26003</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="328"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card highlight-card" data-sector="Supervisora" data-name="vera carvalho">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Vera Carvalho</h4>
+          <span class="sector-tag">Supervisora</span>
+          <div class="phones">
+            <a href="tel:34826028"><i class="fas fa-phone"></i> 3482-6028</a>
+            <a href="tel:26028"><i class="fas fa-phone-volume"></i> Ramal: 26028</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826028"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="gery ricci">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Gery Ricci</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826023"><i class="fas fa-phone"></i> 3482-6023</a>
+            <a href="tel:26023"><i class="fas fa-phone-volume"></i> Ramal: 26023</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826023"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="neura mora">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Neura Mora</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826002"><i class="fas fa-phone"></i> 3482-6002</a>
+            <a href="tel:26002"><i class="fas fa-phone-volume"></i> Ramal: 26002</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826002"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="paulo de rossi">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Paulo de Rossi</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826012"><i class="fas fa-phone"></i> 3482-6012</a>
+            <a href="tel:26012"><i class="fas fa-phone-volume"></i> Ramal: 26012</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826012"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="maiara lunkes nitz">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Maiara Lunkes Nitz</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826034"><i class="fas fa-phone"></i> 3482-6034</a>
+            <a href="tel:26034"><i class="fas fa-phone-volume"></i> Ramal: 26034</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826034"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="neura meneghini">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Neura Meneghini</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826029"><i class="fas fa-phone"></i> 3482-6029</a>
+            <a href="tel:26029"><i class="fas fa-phone-volume"></i> Ramal: 26029</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826029"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="keila presotto">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Keila Presotto</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826031"><i class="fas fa-phone"></i> 3482-6031</a>
+            <a href="tel:26031"><i class="fas fa-phone-volume"></i> Ramal: 26031</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826031"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="viviane frigo">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Viviane Frigo</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826017"><i class="fas fa-phone"></i> 3482-6017</a>
+            <a href="tel:26017"><i class="fas fa-phone-volume"></i> Ramal: 26017</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826017"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Ensino" data-name="roselene jaenisch">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Roselene Jaenisch</h4>
+          <span class="sector-tag">Ensino</span>
+          <div class="phones">
+            <a href="tel:34826011"><i class="fas fa-phone"></i> 3482-6011</a>
+            <a href="tel:26011"><i class="fas fa-phone-volume"></i> Ramal: 26011</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826011"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Equipe Multiprofissional" data-name="nutrição psicologia">
+        <div class="contact-avatar"><i class="fas fa-user-friends"></i></div>
+        <div class="contact-info">
+          <h4>Nutrição / Psicologia</h4>
+          <span class="sector-tag">Multiprofissional</span>
+          <div class="phones">
+            <a href="tel:34826016"><i class="fas fa-phone"></i> 3482-6016</a>
+            <a href="tel:26016"><i class="fas fa-phone-volume"></i> Ramal: 26016</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826016"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Equipe Multiprofissional" data-name="vânia bochi">
+        <div class="contact-avatar"><i class="fas fa-user-friends"></i></div>
+        <div class="contact-info">
+          <h4>Vânia Bochi</h4>
+          <span class="sector-tag">Assistente Social</span>
+          <div class="phones">
+            <a href="tel:34826040"><i class="fas fa-phone"></i> 3482-6040</a>
+            <a href="tel:26040"><i class="fas fa-phone-volume"></i> Ramal: 26040</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826040"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Equipe Multiprofissional" data-name="cleusa ricardo">
+        <div class="contact-avatar"><i class="fas fa-user-friends"></i></div>
+        <div class="contact-info">
+          <h4>Cleusa Ricardo</h4>
+          <span class="sector-tag">Assistente Social</span>
+          <div class="phones">
+            <a href="tel:34826042"><i class="fas fa-phone"></i> 3482-6042</a>
+            <a href="tel:26042"><i class="fas fa-phone-volume"></i> Ramal: 26042</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826042"><i class="fas fa-copy"></i></button>
           <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
         </div>
       </div>
@@ -119,25 +324,165 @@
         </div>
       </div>
 
-      <!-- Ensino -->
-      <div class="contact-card" data-sector="Ensino" data-name="gery ricci">
+      <div class="contact-card" data-sector="NTE" data-name="cleuder streit">
         <div class="contact-avatar"><i class="fas fa-user"></i></div>
         <div class="contact-info">
-          <h4>Gery Ricci</h4>
-          <span class="sector-tag">Ensino</span>
+          <h4>Cleuder Streit</h4>
+          <span class="sector-tag">NTE</span>
           <div class="phones">
-            <a href="tel:34826023"><i class="fas fa-phone"></i> 3482-6023</a>
-            <a href="tel:26023"><i class="fas fa-phone-volume"></i> Ramal: 26023</a>
+            <a href="tel:34826030"><i class="fas fa-phone"></i> 3482-6030</a>
+            <a href="tel:26030"><i class="fas fa-phone-volume"></i> Ramal: 26030</a>
           </div>
         </div>
         <div class="contact-actions">
-          <button class="btn-copy" data-clipboard="34826023"><i class="fas fa-copy"></i></button>
+          <button class="btn-copy" data-clipboard="34826030"><i class="fas fa-copy"></i></button>
           <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
         </div>
       </div>
 
-      <!-- ... e assim por diante para todos os contatos da lista -->
+      <div class="contact-card" data-sector="Recursos Humanos" data-name="salete asen">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Salete Asen</h4>
+          <span class="sector-tag">Recursos Humanos</span>
+          <div class="phones">
+            <a href="tel:34826018"><i class="fas fa-phone"></i> 3482-6018</a>
+            <a href="tel:26018"><i class="fas fa-phone-volume"></i> Ramal: 26018</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826018"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
 
+      <div class="contact-card" data-sector="Recursos Humanos" data-name="adriane ferri">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Adriane Ferri</h4>
+          <span class="sector-tag">Recursos Humanos</span>
+          <div class="phones">
+            <a href="tel:34826010"><i class="fas fa-phone"></i> 3482-6010</a>
+            <a href="tel:26010"><i class="fas fa-phone-volume"></i> Ramal: 26010</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826010"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Recursos Humanos" data-name="sandra toigo">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Sandra Toigo</h4>
+          <span class="sector-tag">Recursos Humanos</span>
+          <div class="phones">
+            <a href="tel:34826037"><i class="fas fa-phone"></i> 3482-6037</a>
+            <a href="tel:26037"><i class="fas fa-phone-volume"></i> Ramal: 26037</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826037"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Recursos Humanos" data-name="luciana volpini">
+        <div class="contact-avatar"><i class="fas fa-user"></i></div>
+        <div class="contact-info">
+          <h4>Luciana Volpini</h4>
+          <span class="sector-tag">Recursos Humanos</span>
+          <div class="phones">
+            <a href="tel:34826020"><i class="fas fa-phone"></i> 3482-6020</a>
+            <a href="tel:26020"><i class="fas fa-phone-volume"></i> Ramal: 26020</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826020"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Núcleo de Convênios" data-name="goreti korb">
+        <div class="contact-avatar"><i class="fas fa-handshake"></i></div>
+        <div class="contact-info">
+          <h4>Goreti Korb</h4>
+          <span class="sector-tag">Núcleo de Convênios</span>
+          <div class="phones">
+            <a href="tel:34826021"><i class="fas fa-phone"></i> 3482-6021</a>
+            <a href="tel:26021"><i class="fas fa-phone-volume"></i> Ramal: 26021</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826021"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Núcleo de Convênios" data-name="clodoaldo fornari">
+        <div class="contact-avatar"><i class="fas fa-handshake"></i></div>
+        <div class="contact-info">
+          <h4>Clodoaldo Fornari</h4>
+          <span class="sector-tag">Núcleo de Convênios</span>
+          <div class="phones">
+            <a href="tel:34826001"><i class="fas fa-phone"></i> 3482-6001</a>
+            <a href="tel:26001"><i class="fas fa-phone-volume"></i> Ramal: 26001</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826001"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Infraestrutura" data-name="daniel faganello">
+        <div class="contact-avatar"><i class="fas fa-tools"></i></div>
+        <div class="contact-info">
+          <h4>Daniel Faganello</h4>
+          <span class="sector-tag">Infraestrutura</span>
+          <div class="phones">
+            <a href="tel:34826006"><i class="fas fa-phone"></i> 3482-6006</a>
+            <a href="tel:26006"><i class="fas fa-phone-volume"></i> Ramal: 26006</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826006"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Infraestrutura" data-name="guilherme comassetto">
+        <div class="contact-avatar"><i class="fas fa-tools"></i></div>
+        <div class="contact-info">
+          <h4>Guilherme Comassetto</h4>
+          <span class="sector-tag">Infraestrutura</span>
+          <div class="phones">
+            <a href="tel:34826000"><i class="fas fa-phone"></i> 3482-6000</a>
+            <a href="tel:26000"><i class="fas fa-phone-volume"></i> Ramal: 26000</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826000"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
+
+      <div class="contact-card" data-sector="Núcleo de Formação" data-name="catarina elizelaine">
+        <div class="contact-avatar"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="contact-info">
+          <h4>Catarina e Elizelaine</h4>
+          <span class="sector-tag">Núcleo de Formação</span>
+          <div class="phones">
+            <a href="tel:34826022"><i class="fas fa-phone"></i> 3482-6022</a>
+            <a href="tel:26022"><i class="fas fa-phone-volume"></i> Ramal: 26022</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn-copy" data-clipboard="34826022"><i class="fas fa-copy"></i></button>
+          <button class="btn-whatsapp-sm"><i class="fab fa-whatsapp"></i></button>
+        </div>
+      </div>
     </div>
 
     <!-- Toast de Confirmação -->

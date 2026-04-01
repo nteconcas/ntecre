@@ -96,25 +96,6 @@ body {
   border-radius: 2px;
 }
 
-.btn-exit {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.5rem 1rem;
-  background: var(--cor-vermelho);
-  color: white;
-  border: none;
-  border-radius: 8px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: var(--transicao);
-}
-.btn-exit:hover {
-  background: var(--cor-vermelho-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(196, 30, 58, 0.3);
-}
-
 .mobile-toggle {
   display: none;
   background: none;
