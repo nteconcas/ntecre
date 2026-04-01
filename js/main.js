@@ -87,6 +87,23 @@ if (filterBtns.length) {
   });
 }
 
+const whatsappButtons = document.querySelectorAll('.btn-whatsapp-sm, .btn-whatsapp');
+if (whatsappButtons.length) {
+  whatsappButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.contact-card') || button.closest('.supervisor-card');
+      if (!card) return;
+      const telLink = card.querySelector('.phones a[href^="tel:"]') || card.querySelector('a[href^="tel:"]');
+      if (!telLink) return;
+      const raw = telLink.getAttribute('href').replace(/\D/g, '');
+      const phone = raw ? `55${raw}` : null;
+      if (phone) {
+        window.open(`https://wa.me/${phone}`, '_blank');
+      }
+    });
+  });
+}
+
 // ===== COPIAR TELEFONE =====
 if (typeof ClipboardJS !== 'undefined') {
   const clipboard = new ClipboardJS('.btn-copy', {

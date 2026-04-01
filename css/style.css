@@ -179,10 +179,22 @@ body {
   justify-content: center;
 }
 
-.hero-image .imgur-embed-pub,
-.hero-image iframe {
-  width: 100% !important;
-  min-height: 320px;
+.hero-image-placeholder,
+.about-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  color: var(--cor-texto-light);
+  text-align: center;
+}
+
+.hero-image-placeholder p,
+.about-placeholder p {
+  max-width: 360px;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .hero-panel .supervisor-card {
@@ -425,11 +437,17 @@ body {
   box-shadow: var(--sombra);
   padding: 1rem;
 }
-.about-media .imgur-embed-pub,
-.about-media iframe {
-  width: 100% !important;
-  min-height: 320px;
+
+.feature-card.supervisor-feature {
+  border: 2px solid var(--cor-vermelho);
+  background: rgba(196, 36, 51, 0.05);
 }
+
+.feature-card.supervisor-feature .icon-box {
+  background: var(--cor-vermelho);
+  color: white;
+}
+
 @media (max-width: 900px) {
   .about-grid {
     grid-template-columns: 1fr;
@@ -719,6 +737,33 @@ body {
 .map-legend i { margin-right: 0.3rem; }
 .map-legend .urban { color: var(--cor-vermelho); }
 .map-legend .rural { color: #27ae60; }
+
+.construction-card {
+  background: var(--cor-card);
+  border-radius: var(--borda-radius);
+  box-shadow: var(--sombra);
+  padding: 3rem 2rem;
+  text-align: center;
+  max-width: 700px;
+  margin: 2rem auto 0;
+}
+
+.construction-icon {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background: var(--cor-palha);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cor-vermelho);
+  font-size: 2rem;
+}
+
+.construction-card h2 {
+  margin: 0 0 1rem;
+}
 
 /* ===== PÁGINA APLICATIVOS ===== */
 .featured-app {
